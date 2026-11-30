@@ -27,5 +27,5 @@ POSTrequest:
       - 140753335
     referenceBases: A
     alternateBases: T
-GETrequest: ?assemblyId=GRCh38&referenceName=chr7&start=140753335&referenceBases=A&alternateBases=T
+GETrequest: assemblyId=GRCh38&referenceName=chr7&start=140753335&referenceBases=A&alternateBases=T
 

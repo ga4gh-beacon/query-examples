@@ -37,5 +37,5 @@ POSTrequest:
       - 21967753
       - 23000000
     variantType: DEL
-GETrequest: ?filters=NCIT:C3058&assemblyId=GRCh38&referenceName=chr9&start=21000001,21975098&end=21967753,23000000&variantType=EFO:0020073
+GETrequest: filters=NCIT:C3058&assemblyId=GRCh38&referenceName=chr9&start=21000001,21975098&end=21967753,23000000&variantType=EFO:0020073
 
