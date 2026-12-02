@@ -12,6 +12,9 @@ description: |-
   * here `assemblyId` and `referenceName` are used but a versioned refseq
     reference would be recommended
   * There is no need for a `referenceBases` value.
+  * Use of `refseq:NC_000007.14` instead of `chr7` is _in principle_ possible
+    and would avoid the need for `assemblyId`; however, sequence identifiers
+    are not widely supported (yet)
 
 # ============================================================================ #
 
